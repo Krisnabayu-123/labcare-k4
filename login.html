@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Masuk ke website LabCare">
+  <title>Masuk — LabCare</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .login-page main {
+      min-height: calc(100vh - 170px);
+    }
+
+    .login-header {
+      justify-content: space-between;
+    }
+
+    .login-header-note {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 600;
+    }
+
+    .login-content {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 65px;
+      align-items: center;
+      padding-top: 65px;
+      padding-bottom: 75px;
+    }
+
+    .login-info h1 {
+      font: 800 clamp(38px, 4.5vw, 58px)/1.15 Manrope, sans-serif;
+      letter-spacing: -2px;
+      margin: 18px 0;
+    }
+
+    .login-info h1 span {
+      color: var(--purple);
+    }
+
+    .login-info>p {
+      max-width: 430px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .login-points {
+      display: grid;
+      gap: 13px;
+      margin-top: 28px;
+    }
+
+    .login-point {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: #5f5d76;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .login-point span {
+      display: grid;
+      place-items: center;
+      width: 31px;
+      height: 31px;
+      border-radius: 10px;
+      background: var(--lilac);
+      color: var(--purple);
+    }
+
+    .login-card {
+      background: #fff;
+      border: 1px solid #eeecf5;
+      border-radius: 18px;
+      padding: 34px;
+      box-shadow: 0 16px 45px #40366b08;
+    }
+
+    .login-card .form-topline {
+      margin-bottom: 22px;
+    }
+
+    .login-card h2 {
+      font: 800 27px Manrope, sans-serif;
+      letter-spacing: -.8px;
+      margin: 0 0 7px;
+    }
+
+    .login-card .login-subtitle {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 0 0 22px;
+    }
+
+    .login-form label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      margin: 16px 0 7px;
+    }
+
+    .login-form input {
+      width: 100%;
+      border: 1px solid #e8e6f0;
+      border-radius: 9px;
+      padding: 12px 13px;
+      background: #fdfdff;
+      outline: 0;
+      color: var(--ink);
+      font-size: 12px;
+    }
+
+    .login-form input:focus {
+      border-color: #9a8ff0;
+      box-shadow: 0 0 0 3px #6657d916;
+      background: #fff;
+    }
+
+    .password-wrap {
+      position: relative;
+    }
+
+    .password-wrap input {
+      padding-right: 78px;
+    }
+
+    .show-password {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      border: 0;
+      background: transparent;
+      color: var(--purple);
+      font-size: 10px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .login-submit {
+      width: 100%;
+      margin-top: 22px;
+    }
+
+    .login-message {
+      min-height: 22px;
+      margin: 12px 0 0;
+      font-size: 11px;
+      color: #d84d5d;
+    }
+
+    .demo-account {
+      margin-top: 18px;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: #f7f5ff;
+      color: #77748e;
+      font-size: 11px;
+      line-height: 1.8;
+    }
+
+    .demo-account strong {
+      color: var(--purple);
+    }
+
+    .login-note {
+      color: #9997aa;
+      font-size: 10px;
+      line-height: 1.7;
+      margin: 15px 0 0;
+    }
+
+    @media(max-width:760px) {
+      .login-header {
+        height: 75px;
+      }
+
+      .login-header-note {
+        display: none;
+      }
+
+      .login-content {
+        grid-template-columns: 1fr;
+        gap: 28px;
+        padding-top: 40px;
+      }
+
+      .login-info h1 {
+        font-size: 39px;
+      }
+
+      .login-card {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body class="login-page">
+  <header class="site-header login-header">
+    <a class="brand" href="login.html"><span class="brand-mark">✦</span><span>Lab<span>Care</span><small>SMART LAB
+          MANAGEMENT</small></span></a>
+    <span class="login-header-note">SISTEM INFORMASI LABORATORIUM</span>
+  </header>
+
+  <main>
+    <section class="section-wrap login-content">
+      <div class="login-info">
+        <div class="eyebrow"><span class="pulse-dot"></span> LABORATORIUM SEKOLAH, LEBIH SIAP</div>
+        <h1>Selamat datang di<br><span>LabCare.</span></h1>
+        <p>Masuk ke website LabCare untuk melihat informasi perangkat komputer, memantau kondisi laboratorium, dan
+          mengirim laporan kerusakan dengan lebih mudah.</p>
+        <div class="login-points">
+          <div class="login-point"><span>▦</span> Informasi inventaris komputer</div>
+          <div class="login-point"><span>✓</span> Pemantauan kondisi perangkat</div>
+          <div class="login-point"><span>↗</span> Pelaporan kerusakan</div>
+        </div>
+      </div>
+
+      <div class="login-card">
+        <div class="form-topline"><span>AREA PENGGUNA</span><span class="required-note">LOGIN SIMULASI</span></div>
+        <h2>Masuk akun</h2>
+        <p class="login-subtitle">Masukkan username dan password untuk melanjutkan.</p>
+        <form class="login-form" id="login-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" placeholder="Masukkan username" autocomplete="username"
+            required>
+          <label for="password">Password</label>
+          <div class="password-wrap">
+            <input id="password" name="password" type="password" placeholder="Masukkan password"
+              autocomplete="current-password" required>
+            <button class="show-password" id="toggle-password" type="button">Lihat</button>
+          </div>
+          <button class="btn btn-primary login-submit" type="submit">Masuk ke LabCare </button>
+          <p class="login-message" id="login-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>y
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="login.html"><span
+        class="brand-mark">✦</span><span>Lab<span>Care</span><small>SMART LAB MANAGEMENT</small></span></a>
+    <p>LabCare — ide sederhana untuk laboratorium yang lebih tertata.</p>
+    <span>© 2026 LabCare · Kelompok 4</span>
+  </footer>
+  <script src="login.js"></script>
+</body>
+
+</html>
